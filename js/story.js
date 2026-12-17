@@ -57,7 +57,7 @@ monogatari.script ({
 		'chapter prologue',
 
 		// ---- 02:54, Jane's bedroom -----------------------------------------
-		'show scene bedroom with fadeIn',
+		'show scene firstscene with fadeIn',
 		stage({}),
 		N('7th attempts<br>Experimenter: Jane Augustine<br>Subject: Jane Augustine',
 		  'การทดลองครั้งที่ 7<br>ผู้ทดลอง: เจน ออกัสติน<br>ผู้ถูกทดลอง: เจน ออกัสติน'),
@@ -65,6 +65,7 @@ monogatari.script ({
 		  'เวลา: 02:54<br>วิธีการ: -<br>ผลลัพธ์: รอดชีวิต'),
 		N('I woke up again, and I don\'t want to talk about it anymore. The world is an everlasting pain for me and my little life. Yet I can\'t die even though I wish to.',
 		  'ฉันตื่นขึ้นมาอีกแล้ว และไม่อยากพูดถึงมันอีก โลกใบนี้คือความเจ็บปวดที่ไม่มีวันจบสำหรับฉันและชีวิตเล็กๆ นี้ แต่ฉันกลับตายไม่ได้ ทั้งที่อยากตาย'),
+		'show scene bedroom with fadeIn',
 		N('I closed my diary and tossed it back to the drawer, then I laid back to bed.',
 		  'ฉันปิดไดอารี่แล้วโยนกลับเข้าลิ้นชัก จากนั้นก็เอนตัวลงนอนบนเตียง'),
 		N('My eyes glance at my left wrist, there are three lines of scars on it.',
@@ -169,8 +170,11 @@ monogatari.script ({
 		  'ควรกลับบ้านเลยดีไหม หรือจะอยู่ที่นี่อีกสักพัก ตอนนี้ท้องฟ้ายังโปร่งอยู่ บางทีอยู่อีกหน่อยก็ดี...'),
 		N('I pulled a pack of cigarettes out of my skirt\'s pocket as I reached the back of the quiet building.',
 		  'ฉันดึงซองบุหรี่ออกมาจากกระเป๋ากระโปรง ตอนที่เดินมาถึงด้านหลังตึกเงียบๆ'),
+		stage({}),
+		'show scene cigarette with fadeIn',
 		N('A cigarette is now in my mouth, then a lighter lighting it up. A short puff, and my head is now a little clearer. It\'s not a good habit, but I want to escape from reality, just for a second...',
 		  'บุหรี่มวนหนึ่งอยู่ในปากแล้ว จากนั้นไฟแช็กก็จุดมันขึ้น ควันสั้นๆ ทำให้หัวโล่งขึ้นเล็กน้อย มันไม่ใช่นิสัยที่ดี แต่ฉันอยากหนีจากความจริง แค่ชั่วขณะเดียวก็ยังดี...'),
+		'show scene smoking with fadeIn',
 		stage({ left: 'jane:surprised', right: 'bianca:happy' }),
 		S('bianca', 'Jane! Ahh, I finally found you', 'เจน! อ๊าา ในที่สุดก็หาเจอสักที'),
 		N('My hand quickly pulled the cigarette out of my mouth and clutched it tight in my fist',

@@ -85,6 +85,8 @@ monogatari.assets ('scenes', {
 	oxford: 'oxford.jpg',
 	classroom: 'classroom.jpg',
 	smoking: 'smoking.jpg',
+	firstscene: 'first_scene.jpg',
+	cigarette: 'cigarette.jpg',
 	pizzeria: 'pizzeria.jpg',
 	// Test (placeholders)
 	study: 'study.svg',
